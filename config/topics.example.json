@@ -1,0 +1,1 @@
+{"queries":[{"id":"child-care","term":"child care","types":["PRORULE","NOTICE"],"per_page":25,"enabled":true},{"id":"public-benefits","term":"public benefits","types":["PRORULE","NOTICE"],"per_page":25,"enabled":true}]}

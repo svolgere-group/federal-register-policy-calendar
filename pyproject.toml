@@ -1,0 +1,22 @@
+[build-system]
+requires=["hatchling"]
+build-backend="hatchling.build"
+[project]
+name="federal-register-policy-calendar"
+version="0.1.0"
+description="Evidence-first Federal Register deadline monitoring and calendar export."
+readme="README.md"
+requires-python=">=3.10"
+license={file="LICENSE"}
+authors=[{name="Svolgere Group"}]
+dependencies=["certifi>=2024.2.2"]
+[project.optional-dependencies]
+dev=["pytest>=8","ruff>=0.6"]
+[project.scripts]
+frpc="frpc.cli:main"
+[tool.hatch.build.targets.wheel]
+packages=["src/frpc"]
+[tool.ruff]
+line-length=100
+extend-exclude=[".venv",".uv-cache"]
+
